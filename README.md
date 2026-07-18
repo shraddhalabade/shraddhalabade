@@ -2,7 +2,7 @@
   <img width="100%" src="https://user-images.githubusercontent.com/90236635/232446433-d5540fa2-fe28-4bb8-b929-cdb51fe61336.gif" alt="MasterHead">
 
 <h1 align="center">Hi 👋, I'm Shraddha Labade</h1>
-<h3 align="center"> A passionate full stack web developer</h3>
+<h3 align="center"> A passionate developer</h3>     //full stack web
 <div align="center">
   <img alt="Coding" height="300" width="450" 
     src="https://cdn.dribbble.com/users/1364029/screenshots/16093268/media/68e82a7fb4904614a9066d6b540c14b2.gif" alt="image">
@@ -20,7 +20,7 @@
 
 <h3 align="left">Languages and Tools:</h3>
 
-- <i>Languages:   </i>HTML,CSS,JavaScript, C, Python <br>
+- <i>Languages:   </i>HTML,CSS,JavaScript, Python <br>
 - <i>Frameworks & Libraries:  </i> React.js, Node.js, Material-UI<br>
 - <i>Databases:</i>mongoDB, MySQL<br>
 - <i>Development Tool:</i> Git, Github, VS Code, Postman<br>
